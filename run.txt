@@ -1,0 +1,2 @@
+ollama serve > /dev/null 2>&1 &
+cd ~/test_project && python3 pi_agent.py
